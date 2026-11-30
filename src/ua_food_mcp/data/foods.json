@@ -1,0 +1,4934 @@
+[
+  {
+    "name": "Яйце куряче варене",
+    "kcal": 155.0,
+    "protein": 13.0,
+    "fat": 11.0,
+    "carbs": 1.1,
+    "category": "Яйця",
+    "emoji": "🥚"
+  },
+  {
+    "name": "Яйце куряче сире",
+    "kcal": 157.0,
+    "protein": 12.7,
+    "fat": 11.5,
+    "carbs": 0.7,
+    "category": "Яйця",
+    "emoji": "🥚"
+  },
+  {
+    "name": "Яйце смажене на олії",
+    "kcal": 196.0,
+    "protein": 13.6,
+    "fat": 15.0,
+    "carbs": 0.9,
+    "category": "Яйця",
+    "emoji": "🍳"
+  },
+  {
+    "name": "Яйце смажене без масла",
+    "kcal": 150.0,
+    "protein": 13.0,
+    "fat": 10.0,
+    "carbs": 0.9,
+    "category": "Яйця",
+    "emoji": "🍳"
+  },
+  {
+    "name": "Яйце смажене на воді",
+    "kcal": 104.0,
+    "protein": 14.0,
+    "fat": 5.0,
+    "carbs": 0.5,
+    "category": "Яйця",
+    "emoji": "🍳"
+  },
+  {
+    "name": "Яйце пашот",
+    "kcal": 143.0,
+    "protein": 12.5,
+    "fat": 9.5,
+    "carbs": 0.7,
+    "category": "Яйця",
+    "emoji": "🥚"
+  },
+  {
+    "name": "Яйце запечене",
+    "kcal": 141.0,
+    "protein": 12.2,
+    "fat": 10.0,
+    "carbs": 1.3,
+    "category": "Яйця",
+    "emoji": "🥚"
+  },
+  {
+    "name": "Омлет з молоком",
+    "kcal": 184.0,
+    "protein": 9.5,
+    "fat": 15.0,
+    "carbs": 2.5,
+    "category": "Яйця",
+    "emoji": "🍳"
+  },
+  {
+    "name": "Омлет без молока",
+    "kcal": 165.0,
+    "protein": 10.0,
+    "fat": 13.0,
+    "carbs": 0.9,
+    "category": "Яйця",
+    "emoji": "🍳"
+  },
+  {
+    "name": "Білок яйця вареного",
+    "kcal": 44.0,
+    "protein": 11.0,
+    "fat": 0.0,
+    "carbs": 0.0,
+    "category": "Яйця",
+    "emoji": "🥚"
+  },
+  {
+    "name": "Жовток яйця",
+    "kcal": 322.0,
+    "protein": 16.0,
+    "fat": 27.0,
+    "carbs": 1.0,
+    "category": "Яйця",
+    "emoji": "🥚"
+  },
+  {
+    "name": "Яйце перепелине варене",
+    "kcal": 168.0,
+    "protein": 13.0,
+    "fat": 13.0,
+    "carbs": 0.6,
+    "category": "Яйця",
+    "emoji": "🥚"
+  },
+  {
+    "name": "Куряча грудка варена",
+    "kcal": 137.0,
+    "protein": 29.0,
+    "fat": 2.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Куряча грудка смажена",
+    "kcal": 165.0,
+    "protein": 31.0,
+    "fat": 4.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Куряча грудка запечена",
+    "kcal": 145.0,
+    "protein": 30.0,
+    "fat": 3.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Куряча грудка на грилі",
+    "kcal": 159.0,
+    "protein": 32.0,
+    "fat": 3.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Куряче стегно варене",
+    "kcal": 185.0,
+    "protein": 22.0,
+    "fat": 11.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Куряче стегно смажене",
+    "kcal": 215.0,
+    "protein": 22.0,
+    "fat": 14.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Куряче стегно запечене",
+    "kcal": 195.0,
+    "protein": 23.0,
+    "fat": 11.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Куряче філе",
+    "kcal": 113.0,
+    "protein": 23.0,
+    "fat": 2.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Куряче крило смажене",
+    "kcal": 291.0,
+    "protein": 27.0,
+    "fat": 19.0,
+    "carbs": 3.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Котлета куряча",
+    "kcal": 192.0,
+    "protein": 16.0,
+    "fat": 12.0,
+    "carbs": 6.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Індичка варена",
+    "kcal": 195.0,
+    "protein": 28.0,
+    "fat": 10.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Індичка запечена",
+    "kcal": 189.0,
+    "protein": 29.0,
+    "fat": 8.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Яловичина варена",
+    "kcal": 254.0,
+    "protein": 26.0,
+    "fat": 17.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Яловичина смажена",
+    "kcal": 280.0,
+    "protein": 25.0,
+    "fat": 20.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Яловичина запечена",
+    "kcal": 265.0,
+    "protein": 27.0,
+    "fat": 17.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Свинина варена",
+    "kcal": 350.0,
+    "protein": 25.0,
+    "fat": 28.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Свинина смажена",
+    "kcal": 375.0,
+    "protein": 24.0,
+    "fat": 31.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Свинина запечена",
+    "kcal": 340.0,
+    "protein": 26.0,
+    "fat": 26.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Баранина варена",
+    "kcal": 292.0,
+    "protein": 25.0,
+    "fat": 21.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Кролик варений",
+    "kcal": 179.0,
+    "protein": 21.0,
+    "fat": 11.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🐰"
+  },
+  {
+    "name": "Котлета домашня",
+    "kcal": 220.0,
+    "protein": 15.0,
+    "fat": 16.0,
+    "carbs": 5.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Котлета з яловичини",
+    "kcal": 235.0,
+    "protein": 17.0,
+    "fat": 17.0,
+    "carbs": 5.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Ковбаса варена",
+    "kcal": 260.0,
+    "protein": 12.0,
+    "fat": 22.0,
+    "carbs": 2.0,
+    "category": "М'ясо",
+    "emoji": "🌭"
+  },
+  {
+    "name": "Сосиска варена",
+    "kcal": 256.0,
+    "protein": 11.0,
+    "fat": 23.0,
+    "carbs": 1.5,
+    "category": "М'ясо",
+    "emoji": "🌭"
+  },
+  {
+    "name": "Шинка",
+    "kcal": 278.0,
+    "protein": 14.0,
+    "fat": 25.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥓"
+  },
+  {
+    "name": "Бекон",
+    "kcal": 541.0,
+    "protein": 37.0,
+    "fat": 42.0,
+    "carbs": 1.4,
+    "category": "М'ясо",
+    "emoji": "🥓"
+  },
+  {
+    "name": "Лосось варений",
+    "kcal": 182.0,
+    "protein": 25.0,
+    "fat": 9.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Лосось запечений",
+    "kcal": 208.0,
+    "protein": 22.0,
+    "fat": 13.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Лосось смажений",
+    "kcal": 220.0,
+    "protein": 23.0,
+    "fat": 14.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Тунець консервований",
+    "kcal": 96.0,
+    "protein": 22.0,
+    "fat": 1.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Тунець варений",
+    "kcal": 139.0,
+    "protein": 30.0,
+    "fat": 1.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Оселедець солоний",
+    "kcal": 217.0,
+    "protein": 17.0,
+    "fat": 16.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Скумбрія запечена",
+    "kcal": 221.0,
+    "protein": 20.0,
+    "fat": 15.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Скумбрія варена",
+    "kcal": 190.0,
+    "protein": 19.0,
+    "fat": 13.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Минтай варений",
+    "kcal": 79.0,
+    "protein": 18.0,
+    "fat": 0.9,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Минтай запечений",
+    "kcal": 90.0,
+    "protein": 19.0,
+    "fat": 1.5,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Короп варений",
+    "kcal": 102.0,
+    "protein": 16.0,
+    "fat": 5.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Судак варений",
+    "kcal": 97.0,
+    "protein": 21.0,
+    "fat": 1.5,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Креветки варені",
+    "kcal": 95.0,
+    "protein": 19.0,
+    "fat": 1.4,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🦐"
+  },
+  {
+    "name": "Краби консервовані",
+    "kcal": 85.0,
+    "protein": 18.0,
+    "fat": 1.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🦀"
+  },
+  {
+    "name": "Молоко 0.5%",
+    "kcal": 35.0,
+    "protein": 3.0,
+    "fat": 0.5,
+    "carbs": 4.8,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Молоко 1.5%",
+    "kcal": 44.0,
+    "protein": 2.9,
+    "fat": 1.5,
+    "carbs": 4.8,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Молоко 2.5%",
+    "kcal": 52.0,
+    "protein": 2.9,
+    "fat": 2.5,
+    "carbs": 4.8,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Молоко 3.2%",
+    "kcal": 60.0,
+    "protein": 2.9,
+    "fat": 3.2,
+    "carbs": 4.8,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Кефір 0%",
+    "kcal": 30.0,
+    "protein": 3.0,
+    "fat": 0.0,
+    "carbs": 4.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Кефір 1%",
+    "kcal": 40.0,
+    "protein": 3.0,
+    "fat": 1.0,
+    "carbs": 4.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Кефір 2.5%",
+    "kcal": 51.0,
+    "protein": 3.0,
+    "fat": 2.5,
+    "carbs": 4.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Ряжанка 2.5%",
+    "kcal": 54.0,
+    "protein": 2.9,
+    "fat": 2.5,
+    "carbs": 4.2,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Сметана 10%",
+    "kcal": 116.0,
+    "protein": 3.0,
+    "fat": 10.0,
+    "carbs": 3.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Сметана 15%",
+    "kcal": 158.0,
+    "protein": 2.6,
+    "fat": 15.0,
+    "carbs": 3.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Сметана 20%",
+    "kcal": 204.0,
+    "protein": 2.5,
+    "fat": 20.0,
+    "carbs": 3.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Творог 0%",
+    "kcal": 71.0,
+    "protein": 16.0,
+    "fat": 0.0,
+    "carbs": 1.8,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Творог 2%",
+    "kcal": 103.0,
+    "protein": 18.0,
+    "fat": 2.0,
+    "carbs": 1.8,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Творог 5%",
+    "kcal": 121.0,
+    "protein": 17.0,
+    "fat": 5.0,
+    "carbs": 1.8,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Творог 9%",
+    "kcal": 159.0,
+    "protein": 16.0,
+    "fat": 9.0,
+    "carbs": 2.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Творог 18%",
+    "kcal": 232.0,
+    "protein": 14.0,
+    "fat": 18.0,
+    "carbs": 2.8,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Йогурт натуральний 1.5%",
+    "kcal": 51.0,
+    "protein": 4.3,
+    "fat": 1.5,
+    "carbs": 3.5,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Йогурт грецький 0%",
+    "kcal": 59.0,
+    "protein": 10.0,
+    "fat": 0.0,
+    "carbs": 3.6,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Йогурт грецький 2%",
+    "kcal": 73.0,
+    "protein": 9.0,
+    "fat": 2.0,
+    "carbs": 3.6,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Сир твердий",
+    "kcal": 364.0,
+    "protein": 25.0,
+    "fat": 29.0,
+    "carbs": 0.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Сир пармезан",
+    "kcal": 431.0,
+    "protein": 38.0,
+    "fat": 29.0,
+    "carbs": 4.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Сир моцарела",
+    "kcal": 280.0,
+    "protein": 18.0,
+    "fat": 22.0,
+    "carbs": 2.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Сир фета",
+    "kcal": 264.0,
+    "protein": 14.0,
+    "fat": 21.0,
+    "carbs": 4.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Сир кисломолочний 0%",
+    "kcal": 71.0,
+    "protein": 16.0,
+    "fat": 0.0,
+    "carbs": 1.8,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Сир кисломолочний 5%",
+    "kcal": 121.0,
+    "protein": 17.0,
+    "fat": 5.0,
+    "carbs": 1.8,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Сир кисломолочний 9%",
+    "kcal": 159.0,
+    "protein": 16.0,
+    "fat": 9.0,
+    "carbs": 2.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Масло вершкове 72%",
+    "kcal": 662.0,
+    "protein": 0.8,
+    "fat": 72.0,
+    "carbs": 0.8,
+    "category": "Молочне",
+    "emoji": "🧈"
+  },
+  {
+    "name": "Масло вершкове 82%",
+    "kcal": 748.0,
+    "protein": 0.8,
+    "fat": 82.0,
+    "carbs": 0.8,
+    "category": "Молочне",
+    "emoji": "🧈"
+  },
+  {
+    "name": "Вершки 10%",
+    "kcal": 118.0,
+    "protein": 2.8,
+    "fat": 10.0,
+    "carbs": 4.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Вершки 20%",
+    "kcal": 205.0,
+    "protein": 2.5,
+    "fat": 20.0,
+    "carbs": 3.5,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Вівсянка варена на воді",
+    "kcal": 88.0,
+    "protein": 3.0,
+    "fat": 1.7,
+    "carbs": 15.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Вівсянка варена на молоці",
+    "kcal": 102.0,
+    "protein": 3.5,
+    "fat": 3.0,
+    "carbs": 15.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Вівсяні пластівці сухі",
+    "kcal": 342.0,
+    "protein": 11.0,
+    "fat": 6.0,
+    "carbs": 60.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Гречка варена",
+    "kcal": 132.0,
+    "protein": 4.5,
+    "fat": 1.1,
+    "carbs": 25.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Гречка суха",
+    "kcal": 313.0,
+    "protein": 12.6,
+    "fat": 3.3,
+    "carbs": 57.1,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Рис білий варений",
+    "kcal": 130.0,
+    "protein": 2.7,
+    "fat": 0.3,
+    "carbs": 28.0,
+    "category": "Крупи",
+    "emoji": "🍚"
+  },
+  {
+    "name": "Рис бурий варений",
+    "kcal": 111.0,
+    "protein": 2.6,
+    "fat": 0.9,
+    "carbs": 23.0,
+    "category": "Крупи",
+    "emoji": "🍚"
+  },
+  {
+    "name": "Рис сухий",
+    "kcal": 344.0,
+    "protein": 7.0,
+    "fat": 0.7,
+    "carbs": 78.0,
+    "category": "Крупи",
+    "emoji": "🍚"
+  },
+  {
+    "name": "Перловка варена",
+    "kcal": 109.0,
+    "protein": 3.0,
+    "fat": 0.4,
+    "carbs": 22.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Пшоно варене",
+    "kcal": 119.0,
+    "protein": 3.0,
+    "fat": 1.1,
+    "carbs": 23.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Манка варена",
+    "kcal": 98.0,
+    "protein": 3.0,
+    "fat": 0.3,
+    "carbs": 21.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Булгур варений",
+    "kcal": 83.0,
+    "protein": 3.1,
+    "fat": 0.2,
+    "carbs": 19.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Кукурудзяна каша",
+    "kcal": 100.0,
+    "protein": 2.5,
+    "fat": 1.0,
+    "carbs": 21.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Пшенична каша",
+    "kcal": 135.0,
+    "protein": 4.0,
+    "fat": 0.5,
+    "carbs": 27.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Хліб білий",
+    "kcal": 265.0,
+    "protein": 8.0,
+    "fat": 2.0,
+    "carbs": 53.0,
+    "category": "Хліб",
+    "emoji": "🍞"
+  },
+  {
+    "name": "Хліб чорний",
+    "kcal": 214.0,
+    "protein": 6.0,
+    "fat": 1.2,
+    "carbs": 42.0,
+    "category": "Хліб",
+    "emoji": "🍞"
+  },
+  {
+    "name": "Хліб цільнозерновий",
+    "kcal": 248.0,
+    "protein": 9.0,
+    "fat": 2.0,
+    "carbs": 48.0,
+    "category": "Хліб",
+    "emoji": "🍞"
+  },
+  {
+    "name": "Хліб житній",
+    "kcal": 210.0,
+    "protein": 6.5,
+    "fat": 1.5,
+    "carbs": 41.0,
+    "category": "Хліб",
+    "emoji": "🍞"
+  },
+  {
+    "name": "Батон нарізний",
+    "kcal": 264.0,
+    "protein": 7.0,
+    "fat": 3.0,
+    "carbs": 52.0,
+    "category": "Хліб",
+    "emoji": "🍞"
+  },
+  {
+    "name": "Лаваш",
+    "kcal": 277.0,
+    "protein": 9.1,
+    "fat": 1.1,
+    "carbs": 57.0,
+    "category": "Хліб",
+    "emoji": "🫓"
+  },
+  {
+    "name": "Тост пшеничний",
+    "kcal": 264.0,
+    "protein": 8.0,
+    "fat": 3.0,
+    "carbs": 52.0,
+    "category": "Хліб",
+    "emoji": "🍞"
+  },
+  {
+    "name": "Хлібці рисові",
+    "kcal": 381.0,
+    "protein": 8.0,
+    "fat": 3.0,
+    "carbs": 81.0,
+    "category": "Хліб",
+    "emoji": "🍘"
+  },
+  {
+    "name": "Крекер",
+    "kcal": 440.0,
+    "protein": 9.0,
+    "fat": 16.0,
+    "carbs": 66.0,
+    "category": "Хліб",
+    "emoji": "🫓"
+  },
+  {
+    "name": "Макарони варені",
+    "kcal": 158.0,
+    "protein": 5.5,
+    "fat": 0.8,
+    "carbs": 31.0,
+    "category": "Макарони",
+    "emoji": "🍝"
+  },
+  {
+    "name": "Спагетті варені",
+    "kcal": 158.0,
+    "protein": 5.5,
+    "fat": 0.9,
+    "carbs": 31.0,
+    "category": "Макарони",
+    "emoji": "🍝"
+  },
+  {
+    "name": "Макарони сухі",
+    "kcal": 337.0,
+    "protein": 11.0,
+    "fat": 1.5,
+    "carbs": 70.0,
+    "category": "Макарони",
+    "emoji": "🍝"
+  },
+  {
+    "name": "Макарони з сиром",
+    "kcal": 218.0,
+    "protein": 8.0,
+    "fat": 8.0,
+    "carbs": 30.0,
+    "category": "Макарони",
+    "emoji": "🍝"
+  },
+  {
+    "name": "Локшина яєчна варена",
+    "kcal": 138.0,
+    "protein": 5.0,
+    "fat": 2.0,
+    "carbs": 26.0,
+    "category": "Макарони",
+    "emoji": "🍜"
+  },
+  {
+    "name": "Картопля варена",
+    "kcal": 82.0,
+    "protein": 2.0,
+    "fat": 0.1,
+    "carbs": 17.0,
+    "category": "Овочі",
+    "emoji": "🥔"
+  },
+  {
+    "name": "Картопля смажена",
+    "kcal": 192.0,
+    "protein": 2.9,
+    "fat": 9.5,
+    "carbs": 23.0,
+    "category": "Овочі",
+    "emoji": "🥔"
+  },
+  {
+    "name": "Картопля запечена",
+    "kcal": 93.0,
+    "protein": 2.5,
+    "fat": 0.1,
+    "carbs": 21.0,
+    "category": "Овочі",
+    "emoji": "🥔"
+  },
+  {
+    "name": "Картопляне пюре",
+    "kcal": 100.0,
+    "protein": 2.5,
+    "fat": 3.0,
+    "carbs": 16.0,
+    "category": "Овочі",
+    "emoji": "🥔"
+  },
+  {
+    "name": "Картопля фрі",
+    "kcal": 312.0,
+    "protein": 3.4,
+    "fat": 15.0,
+    "carbs": 41.0,
+    "category": "Овочі",
+    "emoji": "🍟"
+  },
+  {
+    "name": "Помідор свіжий",
+    "kcal": 20.0,
+    "protein": 1.1,
+    "fat": 0.2,
+    "carbs": 3.5,
+    "category": "Овочі",
+    "emoji": "🍅"
+  },
+  {
+    "name": "Огірок свіжий",
+    "kcal": 15.0,
+    "protein": 0.8,
+    "fat": 0.1,
+    "carbs": 2.5,
+    "category": "Овочі",
+    "emoji": "🥒"
+  },
+  {
+    "name": "Капуста білокачанна",
+    "kcal": 27.0,
+    "protein": 1.8,
+    "fat": 0.1,
+    "carbs": 4.7,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Капуста тушкована",
+    "kcal": 75.0,
+    "protein": 1.8,
+    "fat": 4.0,
+    "carbs": 8.0,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Морква свіжа",
+    "kcal": 41.0,
+    "protein": 0.9,
+    "fat": 0.2,
+    "carbs": 9.0,
+    "category": "Овочі",
+    "emoji": "🥕"
+  },
+  {
+    "name": "Морква варена",
+    "kcal": 35.0,
+    "protein": 0.8,
+    "fat": 0.2,
+    "carbs": 7.5,
+    "category": "Овочі",
+    "emoji": "🥕"
+  },
+  {
+    "name": "Цибуля ріпчаста",
+    "kcal": 41.0,
+    "protein": 1.4,
+    "fat": 0.0,
+    "carbs": 8.2,
+    "category": "Овочі",
+    "emoji": "🧅"
+  },
+  {
+    "name": "Часник",
+    "kcal": 143.0,
+    "protein": 6.5,
+    "fat": 0.5,
+    "carbs": 30.0,
+    "category": "Овочі",
+    "emoji": "🧄"
+  },
+  {
+    "name": "Перець болгарський",
+    "kcal": 31.0,
+    "protein": 1.3,
+    "fat": 0.3,
+    "carbs": 5.4,
+    "category": "Овочі",
+    "emoji": "🫑"
+  },
+  {
+    "name": "Перець болгарський червоний",
+    "kcal": 31.0,
+    "protein": 1.0,
+    "fat": 0.3,
+    "carbs": 6.0,
+    "category": "Овочі",
+    "emoji": "🌶️"
+  },
+  {
+    "name": "Буряк варений",
+    "kcal": 49.0,
+    "protein": 1.9,
+    "fat": 0.0,
+    "carbs": 10.0,
+    "category": "Овочі",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Буряк свіжий",
+    "kcal": 43.0,
+    "protein": 1.5,
+    "fat": 0.0,
+    "carbs": 9.0,
+    "category": "Овочі",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Броколі",
+    "kcal": 34.0,
+    "protein": 2.8,
+    "fat": 0.4,
+    "carbs": 5.0,
+    "category": "Овочі",
+    "emoji": "🥦"
+  },
+  {
+    "name": "Броколі варена",
+    "kcal": 28.0,
+    "protein": 2.4,
+    "fat": 0.4,
+    "carbs": 4.0,
+    "category": "Овочі",
+    "emoji": "🥦"
+  },
+  {
+    "name": "Кабачок",
+    "kcal": 24.0,
+    "protein": 1.5,
+    "fat": 0.3,
+    "carbs": 4.6,
+    "category": "Овочі",
+    "emoji": "🥒"
+  },
+  {
+    "name": "Кабачок тушкований",
+    "kcal": 40.0,
+    "protein": 1.2,
+    "fat": 1.5,
+    "carbs": 5.0,
+    "category": "Овочі",
+    "emoji": "🥒"
+  },
+  {
+    "name": "Баклажан",
+    "kcal": 25.0,
+    "protein": 1.2,
+    "fat": 0.2,
+    "carbs": 5.0,
+    "category": "Овочі",
+    "emoji": "🍆"
+  },
+  {
+    "name": "Баклажан смажений",
+    "kcal": 89.0,
+    "protein": 1.5,
+    "fat": 6.0,
+    "carbs": 7.0,
+    "category": "Овочі",
+    "emoji": "🍆"
+  },
+  {
+    "name": "Гарбуз",
+    "kcal": 28.0,
+    "protein": 1.0,
+    "fat": 0.1,
+    "carbs": 6.0,
+    "category": "Овочі",
+    "emoji": "🎃"
+  },
+  {
+    "name": "Гарбуз варений",
+    "kcal": 25.0,
+    "protein": 0.9,
+    "fat": 0.1,
+    "carbs": 5.5,
+    "category": "Овочі",
+    "emoji": "🎃"
+  },
+  {
+    "name": "Шпинат свіжий",
+    "kcal": 23.0,
+    "protein": 2.9,
+    "fat": 0.4,
+    "carbs": 1.5,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Зелений горошок",
+    "kcal": 73.0,
+    "protein": 5.0,
+    "fat": 0.4,
+    "carbs": 12.0,
+    "category": "Овочі",
+    "emoji": "🫛"
+  },
+  {
+    "name": "Кукурудза варена",
+    "kcal": 123.0,
+    "protein": 3.5,
+    "fat": 2.4,
+    "carbs": 22.0,
+    "category": "Овочі",
+    "emoji": "🌽"
+  },
+  {
+    "name": "Гриби печериці",
+    "kcal": 27.0,
+    "protein": 4.3,
+    "fat": 1.0,
+    "carbs": 1.0,
+    "category": "Овочі",
+    "emoji": "🍄"
+  },
+  {
+    "name": "Гриби смажені",
+    "kcal": 47.0,
+    "protein": 3.5,
+    "fat": 2.5,
+    "carbs": 2.5,
+    "category": "Овочі",
+    "emoji": "🍄"
+  },
+  {
+    "name": "Яблуко",
+    "kcal": 52.0,
+    "protein": 0.3,
+    "fat": 0.2,
+    "carbs": 13.0,
+    "category": "Фрукти",
+    "emoji": "🍎"
+  },
+  {
+    "name": "Яблуко зелене",
+    "kcal": 47.0,
+    "protein": 0.4,
+    "fat": 0.4,
+    "carbs": 11.0,
+    "category": "Фрукти",
+    "emoji": "🍏"
+  },
+  {
+    "name": "Банан",
+    "kcal": 89.0,
+    "protein": 1.1,
+    "fat": 0.3,
+    "carbs": 23.0,
+    "category": "Фрукти",
+    "emoji": "🍌"
+  },
+  {
+    "name": "Апельсин",
+    "kcal": 47.0,
+    "protein": 0.9,
+    "fat": 0.2,
+    "carbs": 12.0,
+    "category": "Фрукти",
+    "emoji": "🍊"
+  },
+  {
+    "name": "Мандарин",
+    "kcal": 53.0,
+    "protein": 0.8,
+    "fat": 0.2,
+    "carbs": 13.0,
+    "category": "Фрукти",
+    "emoji": "🍊"
+  },
+  {
+    "name": "Грейпфрут",
+    "kcal": 42.0,
+    "protein": 0.8,
+    "fat": 0.1,
+    "carbs": 11.0,
+    "category": "Фрукти",
+    "emoji": "🍊"
+  },
+  {
+    "name": "Груша",
+    "kcal": 57.0,
+    "protein": 0.4,
+    "fat": 0.3,
+    "carbs": 15.0,
+    "category": "Фрукти",
+    "emoji": "🍐"
+  },
+  {
+    "name": "Виноград",
+    "kcal": 69.0,
+    "protein": 0.6,
+    "fat": 0.2,
+    "carbs": 18.0,
+    "category": "Фрукти",
+    "emoji": "🍇"
+  },
+  {
+    "name": "Полуниця",
+    "kcal": 32.0,
+    "protein": 0.7,
+    "fat": 0.3,
+    "carbs": 7.0,
+    "category": "Фрукти",
+    "emoji": "🍓"
+  },
+  {
+    "name": "Малина",
+    "kcal": 52.0,
+    "protein": 1.2,
+    "fat": 0.7,
+    "carbs": 11.0,
+    "category": "Фрукти",
+    "emoji": "🍓"
+  },
+  {
+    "name": "Кавун",
+    "kcal": 30.0,
+    "protein": 0.6,
+    "fat": 0.1,
+    "carbs": 7.5,
+    "category": "Фрукти",
+    "emoji": "🍉"
+  },
+  {
+    "name": "Диня",
+    "kcal": 35.0,
+    "protein": 0.6,
+    "fat": 0.3,
+    "carbs": 8.0,
+    "category": "Фрукти",
+    "emoji": "🍈"
+  },
+  {
+    "name": "Лимон",
+    "kcal": 34.0,
+    "protein": 0.9,
+    "fat": 0.1,
+    "carbs": 9.0,
+    "category": "Фрукти",
+    "emoji": "🍋"
+  },
+  {
+    "name": "Персик",
+    "kcal": 39.0,
+    "protein": 0.9,
+    "fat": 0.1,
+    "carbs": 10.0,
+    "category": "Фрукти",
+    "emoji": "🍑"
+  },
+  {
+    "name": "Абрикос",
+    "kcal": 44.0,
+    "protein": 0.9,
+    "fat": 0.3,
+    "carbs": 10.0,
+    "category": "Фрукти",
+    "emoji": "🍑"
+  },
+  {
+    "name": "Слива",
+    "kcal": 46.0,
+    "protein": 0.7,
+    "fat": 0.3,
+    "carbs": 11.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Вишня",
+    "kcal": 52.0,
+    "protein": 1.0,
+    "fat": 0.3,
+    "carbs": 12.0,
+    "category": "Фрукти",
+    "emoji": "🍒"
+  },
+  {
+    "name": "Черешня",
+    "kcal": 52.0,
+    "protein": 1.1,
+    "fat": 0.4,
+    "carbs": 12.0,
+    "category": "Фрукти",
+    "emoji": "🍒"
+  },
+  {
+    "name": "Ківі",
+    "kcal": 61.0,
+    "protein": 1.1,
+    "fat": 0.5,
+    "carbs": 15.0,
+    "category": "Фрукти",
+    "emoji": "🥝"
+  },
+  {
+    "name": "Ананас",
+    "kcal": 50.0,
+    "protein": 0.5,
+    "fat": 0.1,
+    "carbs": 13.0,
+    "category": "Фрукти",
+    "emoji": "🍍"
+  },
+  {
+    "name": "Авокадо",
+    "kcal": 160.0,
+    "protein": 2.0,
+    "fat": 15.0,
+    "carbs": 9.0,
+    "category": "Фрукти",
+    "emoji": "🥑"
+  },
+  {
+    "name": "Чорниця",
+    "kcal": 57.0,
+    "protein": 0.7,
+    "fat": 0.3,
+    "carbs": 14.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Квасоля варена",
+    "kcal": 127.0,
+    "protein": 8.7,
+    "fat": 0.5,
+    "carbs": 22.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Сочевиця варена",
+    "kcal": 116.0,
+    "protein": 9.0,
+    "fat": 0.4,
+    "carbs": 20.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Нут варений",
+    "kcal": 164.0,
+    "protein": 8.9,
+    "fat": 2.6,
+    "carbs": 27.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Горох варений",
+    "kcal": 118.0,
+    "protein": 8.0,
+    "fat": 0.5,
+    "carbs": 20.0,
+    "category": "Бобові",
+    "emoji": "🫛"
+  },
+  {
+    "name": "Едамаме",
+    "kcal": 121.0,
+    "protein": 11.0,
+    "fat": 5.0,
+    "carbs": 9.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Тофу",
+    "kcal": 76.0,
+    "protein": 8.0,
+    "fat": 4.5,
+    "carbs": 1.9,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Горіх волоський",
+    "kcal": 654.0,
+    "protein": 15.0,
+    "fat": 65.0,
+    "carbs": 14.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Мигдаль",
+    "kcal": 579.0,
+    "protein": 21.0,
+    "fat": 50.0,
+    "carbs": 22.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Арахіс",
+    "kcal": 567.0,
+    "protein": 26.0,
+    "fat": 49.0,
+    "carbs": 16.0,
+    "category": "Горіхи",
+    "emoji": "🥜"
+  },
+  {
+    "name": "Насіння соняшнику",
+    "kcal": 584.0,
+    "protein": 21.0,
+    "fat": 51.0,
+    "carbs": 20.0,
+    "category": "Горіхи",
+    "emoji": "🌻"
+  },
+  {
+    "name": "Насіння гарбуза",
+    "kcal": 446.0,
+    "protein": 19.0,
+    "fat": 19.0,
+    "carbs": 54.0,
+    "category": "Горіхи",
+    "emoji": "🌻"
+  },
+  {
+    "name": "Кешью",
+    "kcal": 553.0,
+    "protein": 18.0,
+    "fat": 44.0,
+    "carbs": 30.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Фісташки",
+    "kcal": 562.0,
+    "protein": 20.0,
+    "fat": 45.0,
+    "carbs": 28.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Фундук",
+    "kcal": 628.0,
+    "protein": 15.0,
+    "fat": 61.0,
+    "carbs": 17.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Арахісова паста",
+    "kcal": 588.0,
+    "protein": 25.0,
+    "fat": 50.0,
+    "carbs": 20.0,
+    "category": "Горіхи",
+    "emoji": "🥜"
+  },
+  {
+    "name": "Олія соняшникова",
+    "kcal": 884.0,
+    "protein": 0.0,
+    "fat": 100.0,
+    "carbs": 0.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Олія оливкова",
+    "kcal": 884.0,
+    "protein": 0.0,
+    "fat": 100.0,
+    "carbs": 0.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Олія кокосова",
+    "kcal": 862.0,
+    "protein": 0.0,
+    "fat": 100.0,
+    "carbs": 0.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Маргарин",
+    "kcal": 743.0,
+    "protein": 0.3,
+    "fat": 82.0,
+    "carbs": 1.0,
+    "category": "Олії",
+    "emoji": "🧈"
+  },
+  {
+    "name": "Майонез",
+    "kcal": 680.0,
+    "protein": 2.4,
+    "fat": 74.0,
+    "carbs": 2.6,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Цукор",
+    "kcal": 387.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 100.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Мед",
+    "kcal": 304.0,
+    "protein": 0.8,
+    "fat": 0.0,
+    "carbs": 82.0,
+    "category": "Солодощі",
+    "emoji": "🍯"
+  },
+  {
+    "name": "Шоколад чорний 70%",
+    "kcal": 598.0,
+    "protein": 8.0,
+    "fat": 43.0,
+    "carbs": 46.0,
+    "category": "Солодощі",
+    "emoji": "🍫"
+  },
+  {
+    "name": "Шоколад молочний",
+    "kcal": 535.0,
+    "protein": 7.0,
+    "fat": 30.0,
+    "carbs": 60.0,
+    "category": "Солодощі",
+    "emoji": "🍫"
+  },
+  {
+    "name": "Шоколад білий",
+    "kcal": 539.0,
+    "protein": 6.0,
+    "fat": 32.0,
+    "carbs": 59.0,
+    "category": "Солодощі",
+    "emoji": "🍫"
+  },
+  {
+    "name": "Варення",
+    "kcal": 238.0,
+    "protein": 0.3,
+    "fat": 0.0,
+    "carbs": 63.0,
+    "category": "Солодощі",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Зефір",
+    "kcal": 304.0,
+    "protein": 1.0,
+    "fat": 0.0,
+    "carbs": 79.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Мармелад",
+    "kcal": 321.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 83.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Карамель",
+    "kcal": 371.0,
+    "protein": 0.0,
+    "fat": 2.0,
+    "carbs": 91.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Халва",
+    "kcal": 516.0,
+    "protein": 13.0,
+    "fat": 30.0,
+    "carbs": 55.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Печиво вівсяне",
+    "kcal": 437.0,
+    "protein": 7.0,
+    "fat": 17.0,
+    "carbs": 65.0,
+    "category": "Солодощі",
+    "emoji": "🍪"
+  },
+  {
+    "name": "Печиво цукрове",
+    "kcal": 457.0,
+    "protein": 6.5,
+    "fat": 17.0,
+    "carbs": 70.0,
+    "category": "Солодощі",
+    "emoji": "🍪"
+  },
+  {
+    "name": "Вода",
+    "kcal": 0.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 0.0,
+    "category": "Напої",
+    "emoji": "💧"
+  },
+  {
+    "name": "Кава чорна",
+    "kcal": 2.0,
+    "protein": 0.2,
+    "fat": 0.0,
+    "carbs": 0.3,
+    "category": "Напої",
+    "emoji": "☕"
+  },
+  {
+    "name": "Кава з молоком",
+    "kcal": 48.0,
+    "protein": 1.8,
+    "fat": 2.5,
+    "carbs": 4.5,
+    "category": "Напої",
+    "emoji": "☕"
+  },
+  {
+    "name": "Кава латте",
+    "kcal": 61.0,
+    "protein": 3.0,
+    "fat": 2.8,
+    "carbs": 5.8,
+    "category": "Напої",
+    "emoji": "☕"
+  },
+  {
+    "name": "Чай чорний",
+    "kcal": 1.0,
+    "protein": 0.1,
+    "fat": 0.0,
+    "carbs": 0.3,
+    "category": "Напої",
+    "emoji": "🍵"
+  },
+  {
+    "name": "Чай зелений",
+    "kcal": 1.0,
+    "protein": 0.1,
+    "fat": 0.0,
+    "carbs": 0.2,
+    "category": "Напої",
+    "emoji": "🍵"
+  },
+  {
+    "name": "Сік апельсиновий",
+    "kcal": 45.0,
+    "protein": 0.7,
+    "fat": 0.2,
+    "carbs": 10.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Сік яблучний",
+    "kcal": 46.0,
+    "protein": 0.1,
+    "fat": 0.1,
+    "carbs": 11.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Сік томатний",
+    "kcal": 18.0,
+    "protein": 0.8,
+    "fat": 0.1,
+    "carbs": 3.5,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Кефір питний 1%",
+    "kcal": 40.0,
+    "protein": 3.0,
+    "fat": 1.0,
+    "carbs": 4.0,
+    "category": "Напої",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Какао з молоком",
+    "kcal": 97.0,
+    "protein": 4.2,
+    "fat": 4.5,
+    "carbs": 11.0,
+    "category": "Напої",
+    "emoji": "🍫"
+  },
+  {
+    "name": "Протеїновий коктейль",
+    "kcal": 110.0,
+    "protein": 20.0,
+    "fat": 2.0,
+    "carbs": 5.0,
+    "category": "Напої",
+    "emoji": "💪"
+  },
+  {
+    "name": "Борщ червоний",
+    "kcal": 48.0,
+    "protein": 2.5,
+    "fat": 2.0,
+    "carbs": 5.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Борщ зелений",
+    "kcal": 38.0,
+    "protein": 3.0,
+    "fat": 1.5,
+    "carbs": 3.5,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Вареники з картоплею",
+    "kcal": 210.0,
+    "protein": 6.0,
+    "fat": 3.5,
+    "carbs": 38.0,
+    "category": "Страви",
+    "emoji": "🥟"
+  },
+  {
+    "name": "Вареники з сиром",
+    "kcal": 220.0,
+    "protein": 8.0,
+    "fat": 4.0,
+    "carbs": 36.0,
+    "category": "Страви",
+    "emoji": "🥟"
+  },
+  {
+    "name": "Вареники з вишнею",
+    "kcal": 198.0,
+    "protein": 4.5,
+    "fat": 1.5,
+    "carbs": 40.0,
+    "category": "Страви",
+    "emoji": "🥟"
+  },
+  {
+    "name": "Галушки",
+    "kcal": 195.0,
+    "protein": 6.0,
+    "fat": 4.0,
+    "carbs": 32.0,
+    "category": "Страви",
+    "emoji": "🥟"
+  },
+  {
+    "name": "Деруни",
+    "kcal": 238.0,
+    "protein": 4.5,
+    "fat": 12.0,
+    "carbs": 28.0,
+    "category": "Страви",
+    "emoji": "🥞"
+  },
+  {
+    "name": "Холодець",
+    "kcal": 80.0,
+    "protein": 8.5,
+    "fat": 4.5,
+    "carbs": 0.5,
+    "category": "Страви",
+    "emoji": "🍖"
+  },
+  {
+    "name": "Голубці з м'ясом",
+    "kcal": 160.0,
+    "protein": 9.0,
+    "fat": 9.0,
+    "carbs": 10.0,
+    "category": "Страви",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Млинці",
+    "kcal": 206.0,
+    "protein": 6.5,
+    "fat": 7.0,
+    "carbs": 29.0,
+    "category": "Страви",
+    "emoji": "🥞"
+  },
+  {
+    "name": "Сирники",
+    "kcal": 236.0,
+    "protein": 12.0,
+    "fat": 9.0,
+    "carbs": 26.0,
+    "category": "Страви",
+    "emoji": "🥞"
+  },
+  {
+    "name": "Вінегрет",
+    "kcal": 80.0,
+    "protein": 2.0,
+    "fat": 3.5,
+    "carbs": 11.0,
+    "category": "Страви",
+    "emoji": "🥗"
+  },
+  {
+    "name": "Олів'є",
+    "kcal": 198.0,
+    "protein": 5.5,
+    "fat": 15.0,
+    "carbs": 12.0,
+    "category": "Страви",
+    "emoji": "🥗"
+  },
+  {
+    "name": "Салат з огірків і помідорів",
+    "kcal": 35.0,
+    "protein": 1.0,
+    "fat": 2.0,
+    "carbs": 3.5,
+    "category": "Страви",
+    "emoji": "🥗"
+  },
+  {
+    "name": "Капусняк",
+    "kcal": 42.0,
+    "protein": 2.0,
+    "fat": 1.8,
+    "carbs": 4.5,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Розсольник",
+    "kcal": 45.0,
+    "protein": 2.5,
+    "fat": 2.0,
+    "carbs": 4.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Куліш",
+    "kcal": 98.0,
+    "protein": 3.5,
+    "fat": 3.0,
+    "carbs": 14.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Затірка",
+    "kcal": 115.0,
+    "protein": 3.0,
+    "fat": 3.5,
+    "carbs": 18.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Піца маргарита",
+    "kcal": 250.0,
+    "protein": 11.0,
+    "fat": 9.0,
+    "carbs": 33.0,
+    "category": "Фастфуд",
+    "emoji": "🍕"
+  },
+  {
+    "name": "Бургер",
+    "kcal": 295.0,
+    "protein": 15.0,
+    "fat": 14.0,
+    "carbs": 28.0,
+    "category": "Фастфуд",
+    "emoji": "🍔"
+  },
+  {
+    "name": "Хот-дог",
+    "kcal": 290.0,
+    "protein": 11.0,
+    "fat": 17.0,
+    "carbs": 25.0,
+    "category": "Фастфуд",
+    "emoji": "🌭"
+  },
+  {
+    "name": "Шаурма",
+    "kcal": 220.0,
+    "protein": 12.0,
+    "fat": 11.0,
+    "carbs": 22.0,
+    "category": "Фастфуд",
+    "emoji": "🌯"
+  },
+  {
+    "name": "Протеїн сироватковий",
+    "kcal": 370.0,
+    "protein": 80.0,
+    "fat": 4.0,
+    "carbs": 8.0,
+    "category": "Спорт",
+    "emoji": "💪"
+  },
+  {
+    "name": "Казеїновий протеїн",
+    "kcal": 355.0,
+    "protein": 78.0,
+    "fat": 3.0,
+    "carbs": 10.0,
+    "category": "Спорт",
+    "emoji": "💪"
+  },
+  {
+    "name": "Гейнер",
+    "kcal": 380.0,
+    "protein": 25.0,
+    "fat": 3.0,
+    "carbs": 65.0,
+    "category": "Спорт",
+    "emoji": "💪"
+  },
+  {
+    "name": "BCAA",
+    "kcal": 0.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 0.0,
+    "category": "Спорт",
+    "emoji": "💪"
+  },
+  {
+    "name": "Креатин",
+    "kcal": 0.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 0.0,
+    "category": "Спорт",
+    "emoji": "💪"
+  },
+  {
+    "name": "Омега-3",
+    "kcal": 9.0,
+    "protein": 0.0,
+    "fat": 1.0,
+    "carbs": 0.0,
+    "category": "Спорт",
+    "emoji": "💊"
+  },
+  {
+    "name": "Кріп свіжий",
+    "kcal": 43.0,
+    "protein": 3.5,
+    "fat": 1.1,
+    "carbs": 7.0,
+    "category": "Овочі",
+    "emoji": "🌿"
+  },
+  {
+    "name": "Петрушка свіжа",
+    "kcal": 49.0,
+    "protein": 4.0,
+    "fat": 0.8,
+    "carbs": 8.0,
+    "category": "Овочі",
+    "emoji": "🌿"
+  },
+  {
+    "name": "Базилік свіжий",
+    "kcal": 23.0,
+    "protein": 3.2,
+    "fat": 0.6,
+    "carbs": 2.7,
+    "category": "Овочі",
+    "emoji": "🌿"
+  },
+  {
+    "name": "Рукола",
+    "kcal": 25.0,
+    "protein": 2.6,
+    "fat": 0.7,
+    "carbs": 4.0,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Салат айсберг",
+    "kcal": 14.0,
+    "protein": 1.2,
+    "fat": 0.2,
+    "carbs": 2.2,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Щавель",
+    "kcal": 22.0,
+    "protein": 2.0,
+    "fat": 0.7,
+    "carbs": 3.2,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Кінза свіжа",
+    "kcal": 23.0,
+    "protein": 2.1,
+    "fat": 0.5,
+    "carbs": 4.0,
+    "category": "Овочі",
+    "emoji": "🌿"
+  },
+  {
+    "name": "Мангольд",
+    "kcal": 19.0,
+    "protein": 2.0,
+    "fat": 0.2,
+    "carbs": 3.0,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Листя салату",
+    "kcal": 13.0,
+    "protein": 1.4,
+    "fat": 0.2,
+    "carbs": 2.2,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Редиска",
+    "kcal": 20.0,
+    "protein": 1.2,
+    "fat": 0.1,
+    "carbs": 4.1,
+    "category": "Овочі",
+    "emoji": "🌶️"
+  },
+  {
+    "name": "Ожина",
+    "kcal": 43.0,
+    "protein": 1.4,
+    "fat": 0.5,
+    "carbs": 9.6,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Червона смородина",
+    "kcal": 56.0,
+    "protein": 1.4,
+    "fat": 0.2,
+    "carbs": 13.8,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Чорна смородина",
+    "kcal": 63.0,
+    "protein": 1.4,
+    "fat": 0.4,
+    "carbs": 15.4,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Агрус",
+    "kcal": 44.0,
+    "protein": 0.7,
+    "fat": 0.2,
+    "carbs": 12.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Журавлина",
+    "kcal": 46.0,
+    "protein": 0.4,
+    "fat": 0.1,
+    "carbs": 12.2,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Обліпиха",
+    "kcal": 82.0,
+    "protein": 1.2,
+    "fat": 5.4,
+    "carbs": 11.2,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Курага",
+    "kcal": 241.0,
+    "protein": 5.2,
+    "fat": 0.3,
+    "carbs": 63.9,
+    "category": "Фрукти",
+    "emoji": "🍑"
+  },
+  {
+    "name": "Родзинки",
+    "kcal": 299.0,
+    "protein": 3.1,
+    "fat": 0.5,
+    "carbs": 79.2,
+    "category": "Фрукти",
+    "emoji": "🍇"
+  },
+  {
+    "name": "Чорнослив без кісточки",
+    "kcal": 240.0,
+    "protein": 2.2,
+    "fat": 0.4,
+    "carbs": 64.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Фініки сухі",
+    "kcal": 277.0,
+    "protein": 1.8,
+    "fat": 0.2,
+    "carbs": 75.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Солянка мясна",
+    "kcal": 64.0,
+    "protein": 6.5,
+    "fat": 4.0,
+    "carbs": 3.2,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Гороховий суп",
+    "kcal": 66.0,
+    "protein": 4.5,
+    "fat": 2.0,
+    "carbs": 9.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Уха з риби",
+    "kcal": 62.0,
+    "protein": 8.0,
+    "fat": 3.0,
+    "carbs": 2.5,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Грибна юшка",
+    "kcal": 38.0,
+    "protein": 2.5,
+    "fat": 2.0,
+    "carbs": 4.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Харчо",
+    "kcal": 72.0,
+    "protein": 8.0,
+    "fat": 4.5,
+    "carbs": 3.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Рибний суп",
+    "kcal": 58.0,
+    "protein": 7.0,
+    "fat": 3.0,
+    "carbs": 4.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Гуляш яловичий",
+    "kcal": 145.0,
+    "protein": 13.0,
+    "fat": 9.0,
+    "carbs": 4.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Плов з куркою",
+    "kcal": 190.0,
+    "protein": 11.0,
+    "fat": 9.0,
+    "carbs": 18.0,
+    "category": "Страви",
+    "emoji": "🍚"
+  },
+  {
+    "name": "Лазанья",
+    "kcal": 220.0,
+    "protein": 11.0,
+    "fat": 11.0,
+    "carbs": 18.0,
+    "category": "Страви",
+    "emoji": "🍝"
+  },
+  {
+    "name": "Чізбургер",
+    "kcal": 310.0,
+    "protein": 17.0,
+    "fat": 15.0,
+    "carbs": 26.0,
+    "category": "Фастфуд",
+    "emoji": "🍔"
+  },
+  {
+    "name": "Нагетси курячі",
+    "kcal": 296.0,
+    "protein": 17.0,
+    "fat": 18.0,
+    "carbs": 15.0,
+    "category": "Фастфуд",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Рибні палички",
+    "kcal": 232.0,
+    "protein": 13.0,
+    "fat": 11.0,
+    "carbs": 18.0,
+    "category": "Фастфуд",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Кетчуп",
+    "kcal": 112.0,
+    "protein": 1.8,
+    "fat": 0.6,
+    "carbs": 26.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Гірчиця",
+    "kcal": 162.0,
+    "protein": 9.4,
+    "fat": 10.3,
+    "carbs": 8.2,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Хрін столовий",
+    "kcal": 59.0,
+    "protein": 3.2,
+    "fat": 4.4,
+    "carbs": 8.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Аджика",
+    "kcal": 59.0,
+    "protein": 2.0,
+    "fat": 3.5,
+    "carbs": 8.0,
+    "category": "Олії",
+    "emoji": "🌶️"
+  },
+  {
+    "name": "Ткемалі",
+    "kcal": 82.0,
+    "protein": 1.5,
+    "fat": 4.0,
+    "carbs": 14.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Песто",
+    "kcal": 447.0,
+    "protein": 10.0,
+    "fat": 42.0,
+    "carbs": 12.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Соєвий соус",
+    "kcal": 53.0,
+    "protein": 5.6,
+    "fat": 0.1,
+    "carbs": 8.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Бальзамік",
+    "kcal": 88.0,
+    "protein": 5.0,
+    "fat": 0.0,
+    "carbs": 17.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Компот з сухофруктів",
+    "kcal": 68.0,
+    "protein": 0.5,
+    "fat": 0.1,
+    "carbs": 17.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Узвар",
+    "kcal": 76.0,
+    "protein": 0.3,
+    "fat": 0.0,
+    "carbs": 19.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Квас хлібний",
+    "kcal": 27.0,
+    "protein": 0.2,
+    "fat": 0.0,
+    "carbs": 6.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Лимонад",
+    "kcal": 40.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 10.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Енергетик",
+    "kcal": 45.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 11.0,
+    "category": "Напої",
+    "emoji": "⚡"
+  },
+  {
+    "name": "Морс журавлинний",
+    "kcal": 46.0,
+    "protein": 0.1,
+    "fat": 0.0,
+    "carbs": 11.5,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Глінтвейн безалкогольний",
+    "kcal": 96.0,
+    "protein": 0.2,
+    "fat": 0.1,
+    "carbs": 21.0,
+    "category": "Напої",
+    "emoji": "🍷"
+  },
+  {
+    "name": "Круасан",
+    "kcal": 406.0,
+    "protein": 8.0,
+    "fat": 21.0,
+    "carbs": 46.0,
+    "category": "Хліб",
+    "emoji": "🥐"
+  },
+  {
+    "name": "Булочка з маком",
+    "kcal": 338.0,
+    "protein": 8.0,
+    "fat": 11.0,
+    "carbs": 54.0,
+    "category": "Хліб",
+    "emoji": "🥐"
+  },
+  {
+    "name": "Сирник домашній",
+    "kcal": 321.0,
+    "protein": 17.0,
+    "fat": 13.0,
+    "carbs": 31.0,
+    "category": "Страви",
+    "emoji": "🥞"
+  },
+  {
+    "name": "Пампушки з часником",
+    "kcal": 312.0,
+    "protein": 8.0,
+    "fat": 14.0,
+    "carbs": 39.0,
+    "category": "Хліб",
+    "emoji": "🍞"
+  },
+  {
+    "name": "Ватрушка з сиром",
+    "kcal": 291.0,
+    "protein": 10.0,
+    "fat": 14.0,
+    "carbs": 33.0,
+    "category": "Хліб",
+    "emoji": "🥐"
+  },
+  {
+    "name": "Кекс вафельний",
+    "kcal": 530.0,
+    "protein": 6.0,
+    "fat": 30.0,
+    "carbs": 59.0,
+    "category": "Солодощі",
+    "emoji": "🍰"
+  },
+  {
+    "name": "Еклер",
+    "kcal": 399.0,
+    "protein": 7.0,
+    "fat": 27.0,
+    "carbs": 34.0,
+    "category": "Солодощі",
+    "emoji": "🍰"
+  },
+  {
+    "name": "Тістечко Наполеон",
+    "kcal": 371.0,
+    "protein": 6.0,
+    "fat": 23.0,
+    "carbs": 34.0,
+    "category": "Солодощі",
+    "emoji": "🍰"
+  },
+  {
+    "name": "Качка запечена",
+    "kcal": 337.0,
+    "protein": 19.0,
+    "fat": 28.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦆"
+  },
+  {
+    "name": "Гуска запечена",
+    "kcal": 371.0,
+    "protein": 16.0,
+    "fat": 33.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦆"
+  },
+  {
+    "name": "Печінка куряча тушкована",
+    "kcal": 165.0,
+    "protein": 26.0,
+    "fat": 6.0,
+    "carbs": 1.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Печінка яловича тушкована",
+    "kcal": 205.0,
+    "protein": 29.0,
+    "fat": 9.0,
+    "carbs": 3.5,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Язик яловичий варений",
+    "kcal": 224.0,
+    "protein": 18.0,
+    "fat": 16.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Ковбаска для грилю",
+    "kcal": 278.0,
+    "protein": 13.0,
+    "fat": 24.0,
+    "carbs": 1.0,
+    "category": "М'ясо",
+    "emoji": "🌭"
+  },
+  {
+    "name": "Кровянка",
+    "kcal": 379.0,
+    "protein": 14.0,
+    "fat": 34.0,
+    "carbs": 2.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Сало солоне",
+    "kcal": 797.0,
+    "protein": 2.4,
+    "fat": 89.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥓"
+  },
+  {
+    "name": "Тріска варена",
+    "kcal": 82.0,
+    "protein": 18.0,
+    "fat": 0.7,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Хек варений",
+    "kcal": 86.0,
+    "protein": 17.0,
+    "fat": 1.5,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Лящ смажений",
+    "kcal": 144.0,
+    "protein": 17.0,
+    "fat": 8.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Форель запечена",
+    "kcal": 148.0,
+    "protein": 21.0,
+    "fat": 7.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Вугор запечений",
+    "kcal": 270.0,
+    "protein": 27.0,
+    "fat": 17.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Мідії варені",
+    "kcal": 86.0,
+    "protein": 12.0,
+    "fat": 2.0,
+    "carbs": 4.0,
+    "category": "Риба",
+    "emoji": "🦪"
+  },
+  {
+    "name": "Кальмари варені",
+    "kcal": 92.0,
+    "protein": 18.0,
+    "fat": 1.4,
+    "carbs": 3.0,
+    "category": "Риба",
+    "emoji": "🦑"
+  },
+  {
+    "name": "Восьминіг варений",
+    "kcal": 82.0,
+    "protein": 15.0,
+    "fat": 1.0,
+    "carbs": 2.0,
+    "category": "Риба",
+    "emoji": "🐙"
+  },
+  {
+    "name": "Ячмінна каша варена",
+    "kcal": 109.0,
+    "protein": 2.3,
+    "fat": 0.4,
+    "carbs": 22.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Кус-кус варений",
+    "kcal": 112.0,
+    "protein": 3.8,
+    "fat": 0.2,
+    "carbs": 23.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Кіноа варена",
+    "kcal": 120.0,
+    "protein": 4.4,
+    "fat": 1.9,
+    "carbs": 21.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Амарант варений",
+    "kcal": 102.0,
+    "protein": 3.8,
+    "fat": 2.0,
+    "carbs": 18.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Мигдальне молоко",
+    "kcal": 17.0,
+    "protein": 0.6,
+    "fat": 1.2,
+    "carbs": 0.3,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Соєве молоко",
+    "kcal": 54.0,
+    "protein": 3.3,
+    "fat": 1.8,
+    "carbs": 6.3,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Вівсяне молоко",
+    "kcal": 43.0,
+    "protein": 1.3,
+    "fat": 1.5,
+    "carbs": 7.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Кориця мелена",
+    "kcal": 247.0,
+    "protein": 4.0,
+    "fat": 1.2,
+    "carbs": 81.0,
+    "category": "Спеції",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Імбир мелений",
+    "kcal": 347.0,
+    "protein": 9.0,
+    "fat": 6.0,
+    "carbs": 71.0,
+    "category": "Спеції",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Куркума",
+    "kcal": 354.0,
+    "protein": 8.0,
+    "fat": 10.0,
+    "carbs": 65.0,
+    "category": "Спеції",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Паприка мелена",
+    "kcal": 282.0,
+    "protein": 14.0,
+    "fat": 13.0,
+    "carbs": 54.0,
+    "category": "Спеції",
+    "emoji": "🌶️"
+  },
+  {
+    "name": "Лавровий лист сухий",
+    "kcal": 313.0,
+    "protein": 8.0,
+    "fat": 8.0,
+    "carbs": 75.0,
+    "category": "Спеції",
+    "emoji": "🍃"
+  },
+  {
+    "name": "Чорний перець мелений",
+    "kcal": 304.0,
+    "protein": 11.0,
+    "fat": 3.3,
+    "carbs": 64.0,
+    "category": "Спеції",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Рікота",
+    "kcal": 174.0,
+    "protein": 11.0,
+    "fat": 13.0,
+    "carbs": 3.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Моцарела розсільна",
+    "kcal": 254.0,
+    "protein": 18.0,
+    "fat": 19.0,
+    "carbs": 2.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Айран",
+    "kcal": 41.0,
+    "protein": 3.0,
+    "fat": 1.5,
+    "carbs": 4.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Бринза",
+    "kcal": 298.0,
+    "protein": 17.0,
+    "fat": 24.0,
+    "carbs": 1.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Сирно-вершковий плавлений",
+    "kcal": 285.0,
+    "protein": 14.0,
+    "fat": 23.0,
+    "carbs": 5.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Редька чорна",
+    "kcal": 36.0,
+    "protein": 1.9,
+    "fat": 0.2,
+    "carbs": 7.0,
+    "category": "Овочі",
+    "emoji": "🌶️"
+  },
+  {
+    "name": "Дайкон",
+    "kcal": 21.0,
+    "protein": 0.6,
+    "fat": 0.1,
+    "carbs": 5.0,
+    "category": "Овочі",
+    "emoji": "🥒"
+  },
+  {
+    "name": "Спаржа варена",
+    "kcal": 22.0,
+    "protein": 2.4,
+    "fat": 0.2,
+    "carbs": 4.1,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Артишок сердечко",
+    "kcal": 47.0,
+    "protein": 3.3,
+    "fat": 0.2,
+    "carbs": 11.0,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Цукіні гриль",
+    "kcal": 29.0,
+    "protein": 2.0,
+    "fat": 1.0,
+    "carbs": 4.0,
+    "category": "Овочі",
+    "emoji": "🥒"
+  },
+  {
+    "name": "Томат черрі",
+    "kcal": 29.0,
+    "protein": 1.2,
+    "fat": 0.3,
+    "carbs": 5.8,
+    "category": "Овочі",
+    "emoji": "🍅"
+  },
+  {
+    "name": "Бамія варена",
+    "kcal": 33.0,
+    "protein": 2.0,
+    "fat": 0.2,
+    "carbs": 7.0,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Ріпа варена",
+    "kcal": 28.0,
+    "protein": 0.9,
+    "fat": 0.1,
+    "carbs": 6.4,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Пастернак",
+    "kcal": 75.0,
+    "protein": 1.3,
+    "fat": 0.5,
+    "carbs": 18.0,
+    "category": "Овочі",
+    "emoji": "🥕"
+  },
+  {
+    "name": "Гранат зерна",
+    "kcal": 83.0,
+    "protein": 1.7,
+    "fat": 1.2,
+    "carbs": 19.0,
+    "category": "Фрукти",
+    "emoji": "🍎"
+  },
+  {
+    "name": "Хурма",
+    "kcal": 67.0,
+    "protein": 0.5,
+    "fat": 0.4,
+    "carbs": 18.0,
+    "category": "Фрукти",
+    "emoji": "🍊"
+  },
+  {
+    "name": "Інжир свіжий",
+    "kcal": 74.0,
+    "protein": 0.8,
+    "fat": 0.3,
+    "carbs": 19.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Інжир сухий",
+    "kcal": 277.0,
+    "protein": 3.3,
+    "fat": 0.9,
+    "carbs": 64.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Грейпфрут рожевий",
+    "kcal": 42.0,
+    "protein": 0.8,
+    "fat": 0.1,
+    "carbs": 11.0,
+    "category": "Фрукти",
+    "emoji": "🍊"
+  },
+  {
+    "name": "Манго",
+    "kcal": 65.0,
+    "protein": 0.5,
+    "fat": 0.3,
+    "carbs": 17.0,
+    "category": "Фрукти",
+    "emoji": "🥭"
+  },
+  {
+    "name": "Папая",
+    "kcal": 43.0,
+    "protein": 0.5,
+    "fat": 0.3,
+    "carbs": 11.0,
+    "category": "Фрукти",
+    "emoji": "🥭"
+  },
+  {
+    "name": "Лічі",
+    "kcal": 66.0,
+    "protein": 0.8,
+    "fat": 0.4,
+    "carbs": 17.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Гуава",
+    "kcal": 68.0,
+    "protein": 2.6,
+    "fat": 1.0,
+    "carbs": 14.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Фава боби варені",
+    "kcal": 116.0,
+    "protein": 9.0,
+    "fat": 0.6,
+    "carbs": 21.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Білі боби консервовані",
+    "kcal": 104.0,
+    "protein": 7.0,
+    "fat": 0.6,
+    "carbs": 17.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Стручкова квасоля варена",
+    "kcal": 35.0,
+    "protein": 2.0,
+    "fat": 0.3,
+    "carbs": 7.0,
+    "category": "Овочі",
+    "emoji": "🫛"
+  },
+  {
+    "name": "Мак сухий",
+    "kcal": 525.0,
+    "protein": 21.0,
+    "fat": 42.0,
+    "carbs": 28.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Лляне насіння",
+    "kcal": 534.0,
+    "protein": 21.0,
+    "fat": 42.0,
+    "carbs": 34.0,
+    "category": "Горіхи",
+    "emoji": "🌻"
+  },
+  {
+    "name": "Чіа сухі",
+    "kcal": 486.0,
+    "protein": 17.0,
+    "fat": 31.0,
+    "carbs": 42.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Кунжут",
+    "kcal": 573.0,
+    "protein": 18.0,
+    "fat": 50.0,
+    "carbs": 23.0,
+    "category": "Горіхи",
+    "emoji": "🌻"
+  },
+  {
+    "name": "Бразильський горіх",
+    "kcal": 659.0,
+    "protein": 14.0,
+    "fat": 67.0,
+    "carbs": 12.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Пекан",
+    "kcal": 691.0,
+    "protein": 9.0,
+    "fat": 72.0,
+    "carbs": 14.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Дитяче пюре яблучне",
+    "kcal": 52.0,
+    "protein": 0.2,
+    "fat": 0.2,
+    "carbs": 13.0,
+    "category": "Страви",
+    "emoji": "🍼"
+  },
+  {
+    "name": "Дитяче пюре овочеве",
+    "kcal": 35.0,
+    "protein": 1.2,
+    "fat": 0.5,
+    "carbs": 7.0,
+    "category": "Страви",
+    "emoji": "🍼"
+  },
+  {
+    "name": "Готовий сніданок злаковий",
+    "kcal": 369.0,
+    "protein": 8.0,
+    "fat": 5.0,
+    "carbs": 76.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Батончик мюслі",
+    "kcal": 422.0,
+    "protein": 8.0,
+    "fat": 14.0,
+    "carbs": 66.0,
+    "category": "Солодощі",
+    "emoji": "🍫"
+  },
+  {
+    "name": "Желе фруктове",
+    "kcal": 84.0,
+    "protein": 1.2,
+    "fat": 0.0,
+    "carbs": 20.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Морозиво ванільне",
+    "kcal": 207.0,
+    "protein": 3.5,
+    "fat": 11.0,
+    "carbs": 24.0,
+    "category": "Солодощі",
+    "emoji": "🍦"
+  },
+  {
+    "name": "Морозиво шоколадне",
+    "kcal": 216.0,
+    "protein": 4.0,
+    "fat": 11.0,
+    "carbs": 26.0,
+    "category": "Солодощі",
+    "emoji": "🍦"
+  },
+  {
+    "name": "Йогурт питний з фруктами",
+    "kcal": 82.0,
+    "protein": 2.8,
+    "fat": 2.0,
+    "carbs": 13.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Яблуко Голден",
+    "kcal": 52.0,
+    "protein": 0.3,
+    "fat": 0.3,
+    "carbs": 13.5,
+    "category": "Фрукти",
+    "emoji": "🍎"
+  },
+  {
+    "name": "Яблуко Ред Чіф",
+    "kcal": 50.0,
+    "protein": 0.3,
+    "fat": 0.2,
+    "carbs": 13.0,
+    "category": "Фрукти",
+    "emoji": "🍎"
+  },
+  {
+    "name": "Груша конференція",
+    "kcal": 58.0,
+    "protein": 0.4,
+    "fat": 0.3,
+    "carbs": 15.0,
+    "category": "Фрукти",
+    "emoji": "🍐"
+  },
+  {
+    "name": "Слива угорка",
+    "kcal": 46.0,
+    "protein": 0.7,
+    "fat": 0.3,
+    "carbs": 11.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Абрикос сушений",
+    "kcal": 241.0,
+    "protein": 5.2,
+    "fat": 0.5,
+    "carbs": 63.0,
+    "category": "Фрукти",
+    "emoji": "🍑"
+  },
+  {
+    "name": "Фарш індичий варений (3% жиру)",
+    "kcal": 151.0,
+    "protein": 19.0,
+    "fat": 9.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (4% жиру)",
+    "kcal": 152.0,
+    "protein": 19.0,
+    "fat": 10.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (5% жиру)",
+    "kcal": 153.0,
+    "protein": 19.0,
+    "fat": 8.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (6% жиру)",
+    "kcal": 154.0,
+    "protein": 19.0,
+    "fat": 8.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (7% жиру)",
+    "kcal": 155.0,
+    "protein": 19.0,
+    "fat": 9.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (8% жиру)",
+    "kcal": 156.0,
+    "protein": 19.0,
+    "fat": 9.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (9% жиру)",
+    "kcal": 157.0,
+    "protein": 19.0,
+    "fat": 10.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (10% жиру)",
+    "kcal": 158.0,
+    "protein": 19.0,
+    "fat": 8.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (11% жиру)",
+    "kcal": 159.0,
+    "protein": 19.0,
+    "fat": 8.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (12% жиру)",
+    "kcal": 160.0,
+    "protein": 19.0,
+    "fat": 9.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (13% жиру)",
+    "kcal": 161.0,
+    "protein": 19.0,
+    "fat": 9.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (14% жиру)",
+    "kcal": 162.0,
+    "protein": 19.0,
+    "fat": 10.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (15% жиру)",
+    "kcal": 148.0,
+    "protein": 19.0,
+    "fat": 8.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (16% жиру)",
+    "kcal": 149.0,
+    "protein": 19.0,
+    "fat": 8.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (17% жиру)",
+    "kcal": 150.0,
+    "protein": 19.0,
+    "fat": 9.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (18% жиру)",
+    "kcal": 151.0,
+    "protein": 19.0,
+    "fat": 9.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (19% жиру)",
+    "kcal": 152.0,
+    "protein": 19.0,
+    "fat": 10.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Фарш індичий варений (20% жиру)",
+    "kcal": 153.0,
+    "protein": 19.0,
+    "fat": 8.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Яловичий фарш (жирність 5%)",
+    "kcal": 260.0,
+    "protein": 18.25,
+    "fat": 16.25,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Яловичий фарш (жирність 10%)",
+    "kcal": 255.0,
+    "protein": 18.5,
+    "fat": 17.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Яловичий фарш (жирність 15%)",
+    "kcal": 250.0,
+    "protein": 18.75,
+    "fat": 18.75,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Яловичий фарш (жирність 20%)",
+    "kcal": 245.0,
+    "protein": 19.0,
+    "fat": 20.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Яловичий фарш (жирність 25%)",
+    "kcal": 240.0,
+    "protein": 19.25,
+    "fat": 21.25,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Яловичий фарш (жирність 30%)",
+    "kcal": 235.0,
+    "protein": 19.5,
+    "fat": 22.5,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Свинячий фарш (жирність 15%)",
+    "kcal": 300.0,
+    "protein": 14.0,
+    "fat": 27.2,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Свинячий фарш (жирність 25%)",
+    "kcal": 290.0,
+    "protein": 14.0,
+    "fat": 28.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Свинячий фарш (жирність 35%)",
+    "kcal": 280.0,
+    "protein": 14.0,
+    "fat": 28.8,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Свинячий фарш (жирність 50%)",
+    "kcal": 265.0,
+    "protein": 14.0,
+    "fat": 30.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Курячий фарш (жирність 7%)",
+    "kcal": 148.0,
+    "protein": 18.0,
+    "fat": 10.05,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Курячий фарш (жирність 14%)",
+    "kcal": 141.0,
+    "protein": 18.0,
+    "fat": 11.1,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Курячий фарш (жирність 21%)",
+    "kcal": 134.0,
+    "protein": 18.0,
+    "fat": 12.15,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Сало копчене",
+    "kcal": 586.0,
+    "protein": 2.0,
+    "fat": 62.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥓"
+  },
+  {
+    "name": "Крильця курячі запечені",
+    "kcal": 234.0,
+    "protein": 22.0,
+    "fat": 15.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Стегно індички запечене",
+    "kcal": 176.0,
+    "protein": 28.0,
+    "fat": 7.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Яловичина тушкована",
+    "kcal": 228.0,
+    "protein": 24.0,
+    "fat": 14.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Тефтелі з рисом",
+    "kcal": 172.0,
+    "protein": 12.0,
+    "fat": 9.0,
+    "carbs": 12.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Пельмені варені",
+    "kcal": 224.0,
+    "protein": 12.0,
+    "fat": 10.0,
+    "carbs": 24.0,
+    "category": "Страви",
+    "emoji": "🥟"
+  },
+  {
+    "name": "Вареники з капустою",
+    "kcal": 168.0,
+    "protein": 5.0,
+    "fat": 2.5,
+    "carbs": 32.0,
+    "category": "Страви",
+    "emoji": "🥟"
+  },
+  {
+    "name": "Пиріг з мясом",
+    "kcal": 296.0,
+    "protein": 11.0,
+    "fat": 16.0,
+    "carbs": 28.0,
+    "category": "Страви",
+    "emoji": "🥧"
+  },
+  {
+    "name": "Кекс домашній",
+    "kcal": 385.0,
+    "protein": 6.0,
+    "fat": 18.0,
+    "carbs": 52.0,
+    "category": "Солодощі",
+    "emoji": "🍰"
+  },
+  {
+    "name": "Кутя з пшениці",
+    "kcal": 310.0,
+    "protein": 8.0,
+    "fat": 12.0,
+    "carbs": 48.0,
+    "category": "Страви",
+    "emoji": "🍚"
+  },
+  {
+    "name": "Паска великодня",
+    "kcal": 334.0,
+    "protein": 10.0,
+    "fat": 12.0,
+    "carbs": 56.0,
+    "category": "Хліб",
+    "emoji": "🍞"
+  },
+  {
+    "name": "Пампухи з повидлом",
+    "kcal": 282.0,
+    "protein": 6.0,
+    "fat": 8.0,
+    "carbs": 48.0,
+    "category": "Солодощі",
+    "emoji": "🍩"
+  },
+  {
+    "name": "Сушка",
+    "kcal": 342.0,
+    "protein": 12.0,
+    "fat": 2.5,
+    "carbs": 68.0,
+    "category": "Хліб",
+    "emoji": "🥨"
+  },
+  {
+    "name": "Бублики",
+    "kcal": 344.0,
+    "protein": 10.5,
+    "fat": 1.3,
+    "carbs": 69.0,
+    "category": "Хліб",
+    "emoji": "🥯"
+  },
+  {
+    "name": "Сметана домашня 25%",
+    "kcal": 248.0,
+    "protein": 2.5,
+    "fat": 25.0,
+    "carbs": 3.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Молоко знежирене 0.1%",
+    "kcal": 34.0,
+    "protein": 3.0,
+    "fat": 0.1,
+    "carbs": 5.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Дитячий кефір",
+    "kcal": 54.0,
+    "protein": 2.8,
+    "fat": 3.2,
+    "carbs": 4.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Ягідний йогурт",
+    "kcal": 97.0,
+    "protein": 3.0,
+    "fat": 3.5,
+    "carbs": 14.0,
+    "category": "Молочне",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Сир Чеддер",
+    "kcal": 403.0,
+    "protein": 23.0,
+    "fat": 33.0,
+    "carbs": 3.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Сир Гауда",
+    "kcal": 356.0,
+    "protein": 25.0,
+    "fat": 28.0,
+    "carbs": 2.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Сир дорблю",
+    "kcal": 354.0,
+    "protein": 21.0,
+    "fat": 29.0,
+    "carbs": 2.0,
+    "category": "Молочне",
+    "emoji": "🧀"
+  },
+  {
+    "name": "Морська капуста консервована",
+    "kcal": 24.0,
+    "protein": 1.4,
+    "fat": 0.2,
+    "carbs": 3.0,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Фейхоа",
+    "kcal": 61.0,
+    "protein": 0.8,
+    "fat": 0.4,
+    "carbs": 15.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Бузина ягоди",
+    "kcal": 73.0,
+    "protein": 0.7,
+    "fat": 0.5,
+    "carbs": 18.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Рибіз чорний",
+    "kcal": 63.0,
+    "protein": 1.4,
+    "fat": 0.4,
+    "carbs": 15.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Шовковиця",
+    "kcal": 43.0,
+    "protein": 1.4,
+    "fat": 0.4,
+    "carbs": 9.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Інжирні круглі",
+    "kcal": 74.0,
+    "protein": 0.8,
+    "fat": 0.3,
+    "carbs": 19.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Гранатовий сік",
+    "kcal": 54.0,
+    "protein": 0.3,
+    "fat": 0.1,
+    "carbs": 13.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Морквяний сік",
+    "kcal": 41.0,
+    "protein": 1.1,
+    "fat": 0.2,
+    "carbs": 9.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Буряковий сік",
+    "kcal": 42.0,
+    "protein": 1.6,
+    "fat": 0.2,
+    "carbs": 9.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Ромашковий чай",
+    "kcal": 1.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 0.2,
+    "category": "Напої",
+    "emoji": "🍵"
+  },
+  {
+    "name": "Чай імбирний з медом",
+    "kcal": 42.0,
+    "protein": 0.1,
+    "fat": 0.1,
+    "carbs": 10.0,
+    "category": "Напої",
+    "emoji": "🍵"
+  },
+  {
+    "name": "Кава еспресо",
+    "kcal": 9.0,
+    "protein": 0.1,
+    "fat": 0.2,
+    "carbs": 1.0,
+    "category": "Напої",
+    "emoji": "☕"
+  },
+  {
+    "name": "Раф кава",
+    "kcal": 175.0,
+    "protein": 3.0,
+    "fat": 9.0,
+    "carbs": 16.0,
+    "category": "Напої",
+    "emoji": "☕"
+  },
+  {
+    "name": "Фрапе",
+    "kcal": 156.0,
+    "protein": 2.5,
+    "fat": 6.0,
+    "carbs": 24.0,
+    "category": "Напої",
+    "emoji": "☕"
+  },
+  {
+    "name": "Гречані млинці",
+    "kcal": 178.0,
+    "protein": 6.0,
+    "fat": 4.5,
+    "carbs": 28.0,
+    "category": "Страви",
+    "emoji": "🥞"
+  },
+  {
+    "name": "Млинці на молоці",
+    "kcal": 233.0,
+    "protein": 6.5,
+    "fat": 8.0,
+    "carbs": 32.0,
+    "category": "Страви",
+    "emoji": "🥞"
+  },
+  {
+    "name": "Оладки картопляні",
+    "kcal": 185.0,
+    "protein": 4.0,
+    "fat": 8.0,
+    "carbs": 24.0,
+    "category": "Страви",
+    "emoji": "🥞"
+  },
+  {
+    "name": "Котлета по-київськи",
+    "kcal": 298.0,
+    "protein": 18.0,
+    "fat": 20.0,
+    "carbs": 7.0,
+    "category": "Страви",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Риба під маринадом",
+    "kcal": 156.0,
+    "protein": 14.0,
+    "fat": 10.0,
+    "carbs": 4.0,
+    "category": "Страви",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Квашена капуста тушкована",
+    "kcal": 47.0,
+    "protein": 1.6,
+    "fat": 2.5,
+    "carbs": 6.0,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Огірки малосольні",
+    "kcal": 13.0,
+    "protein": 0.8,
+    "fat": 0.1,
+    "carbs": 2.5,
+    "category": "Овочі",
+    "emoji": "🥒"
+  },
+  {
+    "name": "Томати власного соку",
+    "kcal": 21.0,
+    "protein": 1.1,
+    "fat": 0.2,
+    "carbs": 4.0,
+    "category": "Овочі",
+    "emoji": "🍅"
+  },
+  {
+    "name": "Закуска з баклажанів",
+    "kcal": 93.0,
+    "protein": 1.5,
+    "fat": 7.0,
+    "carbs": 6.0,
+    "category": "Овочі",
+    "emoji": "🍆"
+  },
+  {
+    "name": "Ікра кабачкова",
+    "kcal": 92.0,
+    "protein": 1.2,
+    "fat": 6.0,
+    "carbs": 8.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Грибна ікра",
+    "kcal": 67.0,
+    "protein": 2.0,
+    "fat": 4.0,
+    "carbs": 6.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Сало з часником",
+    "kcal": 770.0,
+    "protein": 2.0,
+    "fat": 83.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥓"
+  },
+  {
+    "name": "Мисливські ковбаски",
+    "kcal": 259.0,
+    "protein": 15.0,
+    "fat": 22.0,
+    "carbs": 1.0,
+    "category": "М'ясо",
+    "emoji": "🌭"
+  },
+  {
+    "name": "Ковбаска для хот-дога",
+    "kcal": 276.0,
+    "protein": 10.0,
+    "fat": 25.0,
+    "carbs": 2.0,
+    "category": "М'ясо",
+    "emoji": "🌭"
+  },
+  {
+    "name": "Тушонка яловича",
+    "kcal": 232.0,
+    "protein": 17.0,
+    "fat": 17.0,
+    "carbs": 0.5,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Паштет печінковий",
+    "kcal": 305.0,
+    "protein": 14.0,
+    "fat": 28.0,
+    "carbs": 2.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Рибні консерви в олії",
+    "kcal": 192.0,
+    "protein": 17.0,
+    "fat": 13.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Сардини консервовані",
+    "kcal": 208.0,
+    "protein": 25.0,
+    "fat": 11.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Килька пряна",
+    "kcal": 134.0,
+    "protein": 17.0,
+    "fat": 7.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Крабові палички",
+    "kcal": 88.0,
+    "protein": 6.0,
+    "fat": 1.0,
+    "carbs": 13.0,
+    "category": "Риба",
+    "emoji": "🦀"
+  },
+  {
+    "name": "Кальмари консервовані",
+    "kcal": 104.0,
+    "protein": 18.0,
+    "fat": 2.0,
+    "carbs": 3.0,
+    "category": "Риба",
+    "emoji": "🦑"
+  },
+  {
+    "name": "Вівсяне печиво",
+    "kcal": 448.0,
+    "protein": 7.0,
+    "fat": 18.0,
+    "carbs": 65.0,
+    "category": "Солодощі",
+    "emoji": "🍪"
+  },
+  {
+    "name": "Зефір шоколадний",
+    "kcal": 324.0,
+    "protein": 1.2,
+    "fat": 2.0,
+    "carbs": 78.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Пастила яблучна",
+    "kcal": 310.0,
+    "protein": 0.5,
+    "fat": 0.0,
+    "carbs": 80.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Безе",
+    "kcal": 400.0,
+    "protein": 2.5,
+    "fat": 0.0,
+    "carbs": 92.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Драже горіхове",
+    "kcal": 545.0,
+    "protein": 12.0,
+    "fat": 35.0,
+    "carbs": 45.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Горіхи в шоколаді",
+    "kcal": 546.0,
+    "protein": 9.0,
+    "fat": 35.0,
+    "carbs": 48.0,
+    "category": "Солодощі",
+    "emoji": "🍫"
+  },
+  {
+    "name": "Карамельні цукерки",
+    "kcal": 382.0,
+    "protein": 0.0,
+    "fat": 3.5,
+    "carbs": 90.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Чіпси картопляні",
+    "kcal": 536.0,
+    "protein": 7.0,
+    "fat": 35.0,
+    "carbs": 53.0,
+    "category": "Фастфуд",
+    "emoji": "🍟"
+  },
+  {
+    "name": "Сухарики зі смаком сиру",
+    "kcal": 468.0,
+    "protein": 12.0,
+    "fat": 20.0,
+    "carbs": 58.0,
+    "category": "Фастфуд",
+    "emoji": "🥨"
+  },
+  {
+    "name": "Попкорн солоний",
+    "kcal": 387.0,
+    "protein": 12.0,
+    "fat": 4.5,
+    "carbs": 77.0,
+    "category": "Фастфуд",
+    "emoji": "🍿"
+  },
+  {
+    "name": "Горох сушений варений",
+    "kcal": 123.0,
+    "protein": 9.0,
+    "fat": 0.4,
+    "carbs": 21.0,
+    "category": "Бобові",
+    "emoji": "🫛"
+  },
+  {
+    "name": "Квасоля червона варена",
+    "kcal": 127.0,
+    "protein": 8.7,
+    "fat": 0.5,
+    "carbs": 23.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Соя варена",
+    "kcal": 173.0,
+    "protein": 16.6,
+    "fat": 9.0,
+    "carbs": 10.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Місо паста",
+    "kcal": 199.0,
+    "protein": 12.0,
+    "fat": 6.0,
+    "carbs": 26.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Арахіс смажений солоний",
+    "kcal": 626.0,
+    "protein": 26.0,
+    "fat": 52.0,
+    "carbs": 13.0,
+    "category": "Горіхи",
+    "emoji": "🥜"
+  },
+  {
+    "name": "Насіння дині",
+    "kcal": 556.0,
+    "protein": 21.0,
+    "fat": 47.0,
+    "carbs": 18.0,
+    "category": "Горіхи",
+    "emoji": "🌻"
+  },
+  {
+    "name": "Насіння кунжуту чорне",
+    "kcal": 565.0,
+    "protein": 19.0,
+    "fat": 50.0,
+    "carbs": 12.0,
+    "category": "Горіхи",
+    "emoji": "🌻"
+  },
+  {
+    "name": "Борошно вівсяне",
+    "kcal": 389.0,
+    "protein": 13.2,
+    "fat": 7.2,
+    "carbs": 68.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Борошно гречане",
+    "kcal": 353.0,
+    "protein": 13.6,
+    "fat": 3.1,
+    "carbs": 71.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Крохмаль картопляний",
+    "kcal": 313.0,
+    "protein": 0.1,
+    "fat": 0.0,
+    "carbs": 83.0,
+    "category": "Крупи",
+    "emoji": "🥣"
+  },
+  {
+    "name": "Мигдальне борошно",
+    "kcal": 571.0,
+    "protein": 21.0,
+    "fat": 50.0,
+    "carbs": 19.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Кусочки тофу копчені",
+    "kcal": 220.0,
+    "protein": 18.0,
+    "fat": 14.0,
+    "carbs": 4.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Сейтан печений",
+    "kcal": 143.0,
+    "protein": 27.0,
+    "fat": 2.0,
+    "carbs": 12.0,
+    "category": "Бобові",
+    "emoji": "🫘"
+  },
+  {
+    "name": "Рисова локшина сира",
+    "kcal": 344.0,
+    "protein": 7.0,
+    "fat": 0.7,
+    "carbs": 78.0,
+    "category": "Макарони",
+    "emoji": "🍜"
+  },
+  {
+    "name": "Локшина рисова варена",
+    "kcal": 109.0,
+    "protein": 2.0,
+    "fat": 0.2,
+    "carbs": 24.0,
+    "category": "Макарони",
+    "emoji": "🍜"
+  },
+  {
+    "name": "Удон варений",
+    "kcal": 138.0,
+    "protein": 3.5,
+    "fat": 0.5,
+    "carbs": 28.0,
+    "category": "Макарони",
+    "emoji": "🍜"
+  },
+  {
+    "name": "Рамен сирий",
+    "kcal": 448.0,
+    "protein": 10.0,
+    "fat": 16.0,
+    "carbs": 65.0,
+    "category": "Макарони",
+    "emoji": "🍜"
+  },
+  {
+    "name": "Рамен зварений з бульйоном",
+    "kcal": 188.0,
+    "protein": 7.0,
+    "fat": 7.0,
+    "carbs": 25.0,
+    "category": "Макарони",
+    "emoji": "🍜"
+  },
+  {
+    "name": "Запіканка з макаронів",
+    "kcal": 178.0,
+    "protein": 9.0,
+    "fat": 7.0,
+    "carbs": 22.0,
+    "category": "Страви",
+    "emoji": "🍝"
+  },
+  {
+    "name": "Котлети з індички",
+    "kcal": 165.0,
+    "protein": 20.0,
+    "fat": 8.0,
+    "carbs": 2.0,
+    "category": "М'ясо",
+    "emoji": "🦃"
+  },
+  {
+    "name": "Стейк свинини на грилі",
+    "kcal": 291.0,
+    "protein": 27.0,
+    "fat": 20.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Ребра свинячі запечені",
+    "kcal": 322.0,
+    "protein": 18.0,
+    "fat": 26.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Яловичий стейк medium",
+    "kcal": 271.0,
+    "protein": 26.0,
+    "fat": 18.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Філе минтаю парове",
+    "kcal": 73.0,
+    "protein": 17.0,
+    "fat": 0.8,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Судак запечений з овочами",
+    "kcal": 95.0,
+    "protein": 18.0,
+    "fat": 2.5,
+    "carbs": 3.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Короп смажений",
+    "kcal": 162.0,
+    "protein": 19.0,
+    "fat": 9.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Килька смажена",
+    "kcal": 221.0,
+    "protein": 17.0,
+    "fat": 16.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Окунь річковий варений",
+    "kcal": 82.0,
+    "protein": 17.0,
+    "fat": 1.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Щука варена",
+    "kcal": 84.0,
+    "protein": 18.0,
+    "fat": 1.1,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Фарширований перець",
+    "kcal": 134.0,
+    "protein": 8.0,
+    "fat": 7.0,
+    "carbs": 10.0,
+    "category": "Страви",
+    "emoji": "🫑"
+  },
+  {
+    "name": "Лечо",
+    "kcal": 58.0,
+    "protein": 1.5,
+    "fat": 3.0,
+    "carbs": 6.0,
+    "category": "Страви",
+    "emoji": "🫑"
+  },
+  {
+    "name": "Рагу з овочів",
+    "kcal": 52.0,
+    "protein": 2.0,
+    "fat": 2.5,
+    "carbs": 6.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Грибний соус",
+    "kcal": 61.0,
+    "protein": 2.5,
+    "fat": 4.0,
+    "carbs": 5.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Білий соус бешамель",
+    "kcal": 130.0,
+    "protein": 3.5,
+    "fat": 10.0,
+    "carbs": 8.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Сметанний соус",
+    "kcal": 176.0,
+    "protein": 2.5,
+    "fat": 17.0,
+    "carbs": 4.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Цукати",
+    "kcal": 319.0,
+    "protein": 0.5,
+    "fat": 0.0,
+    "carbs": 83.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Локум",
+    "kcal": 369.0,
+    "protein": 0.0,
+    "fat": 0.1,
+    "carbs": 93.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Рахат-лукум",
+    "kcal": 369.0,
+    "protein": 0.1,
+    "fat": 0.1,
+    "carbs": 93.0,
+    "category": "Солодощі",
+    "emoji": "🍬"
+  },
+  {
+    "name": "Торт медовик",
+    "kcal": 478.0,
+    "protein": 5.0,
+    "fat": 22.0,
+    "carbs": 65.0,
+    "category": "Солодощі",
+    "emoji": "🍰"
+  },
+  {
+    "name": "Торт Київський",
+    "kcal": 465.0,
+    "protein": 7.0,
+    "fat": 24.0,
+    "carbs": 58.0,
+    "category": "Солодощі",
+    "emoji": "🍰"
+  },
+  {
+    "name": "Мус шоколадний",
+    "kcal": 228.0,
+    "protein": 5.0,
+    "fat": 14.0,
+    "carbs": 20.0,
+    "category": "Солодощі",
+    "emoji": "🍰"
+  },
+  {
+    "name": "Пудинг молочний",
+    "kcal": 134.0,
+    "protein": 4.0,
+    "fat": 4.5,
+    "carbs": 20.0,
+    "category": "Солодощі",
+    "emoji": "🍮"
+  },
+  {
+    "name": "Кисіль ягідний",
+    "kcal": 53.0,
+    "protein": 0.4,
+    "fat": 0.1,
+    "carbs": 13.0,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Овсяний відвар",
+    "kcal": 14.0,
+    "protein": 0.5,
+    "fat": 0.0,
+    "carbs": 3.0,
+    "category": "Напої",
+    "emoji": "🥛"
+  },
+  {
+    "name": "Відвар шипшини",
+    "kcal": 22.0,
+    "protein": 0.3,
+    "fat": 0.0,
+    "carbs": 5.0,
+    "category": "Напої",
+    "emoji": "🍵"
+  },
+  {
+    "name": "Сік мультивітамінний",
+    "kcal": 52.0,
+    "protein": 0.3,
+    "fat": 0.0,
+    "carbs": 12.5,
+    "category": "Напої",
+    "emoji": "🧃"
+  },
+  {
+    "name": "Смузі ягідний",
+    "kcal": 62.0,
+    "protein": 1.2,
+    "fat": 0.5,
+    "carbs": 13.0,
+    "category": "Напої",
+    "emoji": "🥤"
+  },
+  {
+    "name": "Протеїновий батончик",
+    "kcal": 412.0,
+    "protein": 25.0,
+    "fat": 15.0,
+    "carbs": 35.0,
+    "category": "Спорт",
+    "emoji": "💪"
+  },
+  {
+    "name": "Батончик з горіхами",
+    "kcal": 470.0,
+    "protein": 12.0,
+    "fat": 28.0,
+    "carbs": 40.0,
+    "category": "Спорт",
+    "emoji": "💪"
+  },
+  {
+    "name": "Ізотонік",
+    "kcal": 26.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 6.5,
+    "category": "Спорт",
+    "emoji": "💧"
+  },
+  {
+    "name": "Глюкоза таблетки",
+    "kcal": 380.0,
+    "protein": 0.0,
+    "fat": 0.0,
+    "carbs": 95.0,
+    "category": "Спорт",
+    "emoji": "💊"
+  },
+  {
+    "name": "Хімічно чистий протеїн на порцію",
+    "kcal": 124.0,
+    "protein": 24.0,
+    "fat": 2.0,
+    "carbs": 3.0,
+    "category": "Спорт",
+    "emoji": "💪"
+  },
+  {
+    "name": "Мигдаль подрібнений",
+    "kcal": 611.0,
+    "protein": 21.0,
+    "fat": 55.0,
+    "carbs": 18.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Фундук смажений",
+    "kcal": 686.0,
+    "protein": 16.0,
+    "fat": 62.0,
+    "carbs": 17.0,
+    "category": "Горіхи",
+    "emoji": "🌰"
+  },
+  {
+    "name": "Насіння соняшнику смажене солоне",
+    "kcal": 601.0,
+    "protein": 20.0,
+    "fat": 52.0,
+    "carbs": 23.0,
+    "category": "Горіхи",
+    "emoji": "🌻"
+  },
+  {
+    "name": "Грецький салат",
+    "kcal": 154.0,
+    "protein": 5.0,
+    "fat": 14.0,
+    "carbs": 4.0,
+    "category": "Страви",
+    "emoji": "🥗"
+  },
+  {
+    "name": "Цезар з куркою",
+    "kcal": 165.0,
+    "protein": 14.0,
+    "fat": 10.0,
+    "carbs": 6.0,
+    "category": "Страви",
+    "emoji": "🥗"
+  },
+  {
+    "name": "Салат коул-сло",
+    "kcal": 120.0,
+    "protein": 1.5,
+    "fat": 9.0,
+    "carbs": 9.0,
+    "category": "Страви",
+    "emoji": "🥗"
+  },
+  {
+    "name": "Крабовий салат",
+    "kcal": 142.0,
+    "protein": 7.0,
+    "fat": 9.0,
+    "carbs": 10.0,
+    "category": "Страви",
+    "emoji": "🥗"
+  },
+  {
+    "name": "Запечені яблука з медом",
+    "kcal": 102.0,
+    "protein": 0.5,
+    "fat": 0.3,
+    "carbs": 24.0,
+    "category": "Страви",
+    "emoji": "🍎"
+  },
+  {
+    "name": "Сирник запечений в духовці",
+    "kcal": 214.0,
+    "protein": 14.0,
+    "fat": 12.0,
+    "carbs": 16.0,
+    "category": "Страви",
+    "emoji": "🥞"
+  },
+  {
+    "name": "Запіканка з картоплі та фаршу",
+    "kcal": 138.0,
+    "protein": 9.0,
+    "fat": 6.0,
+    "carbs": 12.0,
+    "category": "Страви",
+    "emoji": "🥔"
+  },
+  {
+    "name": "Фондю сирне",
+    "kcal": 263.0,
+    "protein": 14.0,
+    "fat": 20.0,
+    "carbs": 4.0,
+    "category": "Страви",
+    "emoji": "🫕"
+  },
+  {
+    "name": "Раки варені",
+    "kcal": 96.0,
+    "protein": 19.0,
+    "fat": 1.3,
+    "carbs": 0.5,
+    "category": "Риба",
+    "emoji": "🦞"
+  },
+  {
+    "name": "Омар мясо",
+    "kcal": 93.0,
+    "protein": 20.0,
+    "fat": 1.0,
+    "carbs": 1.0,
+    "category": "Риба",
+    "emoji": "🦞"
+  },
+  {
+    "name": "Устриці",
+    "kcal": 81.0,
+    "protein": 9.0,
+    "fat": 2.3,
+    "carbs": 4.9,
+    "category": "Риба",
+    "emoji": "🦪"
+  },
+  {
+    "name": "Ікра осетрова",
+    "kcal": 235.0,
+    "protein": 28.0,
+    "fat": 14.0,
+    "carbs": 1.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Сік оселедця з олією",
+    "kcal": 261.0,
+    "protein": 18.0,
+    "fat": 22.0,
+    "carbs": 0.0,
+    "category": "Риба",
+    "emoji": "🐟"
+  },
+  {
+    "name": "Копчена курка",
+    "kcal": 184.0,
+    "protein": 27.0,
+    "fat": 8.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Копчена свинина",
+    "kcal": 458.0,
+    "protein": 23.0,
+    "fat": 40.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥓"
+  },
+  {
+    "name": "Буженина",
+    "kcal": 257.0,
+    "protein": 18.0,
+    "fat": 20.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Грудинка копчена",
+    "kcal": 384.0,
+    "protein": 16.0,
+    "fat": 35.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥓"
+  },
+  {
+    "name": "Яловичий бастурма",
+    "kcal": 226.0,
+    "protein": 30.0,
+    "fat": 12.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🥩"
+  },
+  {
+    "name": "Курячі стегна запечені",
+    "kcal": 192.0,
+    "protein": 24.0,
+    "fat": 10.0,
+    "carbs": 0.0,
+    "category": "М'ясо",
+    "emoji": "🍗"
+  },
+  {
+    "name": "Фрикадельки томатні",
+    "kcal": 156.0,
+    "protein": 12.0,
+    "fat": 8.0,
+    "carbs": 8.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Мусака",
+    "kcal": 160.0,
+    "protein": 10.0,
+    "fat": 9.0,
+    "carbs": 9.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Тефтелі з підливою",
+    "kcal": 142.0,
+    "protein": 11.0,
+    "fat": 7.0,
+    "carbs": 9.0,
+    "category": "Страви",
+    "emoji": "🍲"
+  },
+  {
+    "name": "Картопля по-селянськи",
+    "kcal": 132.0,
+    "protein": 3.0,
+    "fat": 5.0,
+    "carbs": 20.0,
+    "category": "Овочі",
+    "emoji": "🥔"
+  },
+  {
+    "name": "Молодий горошок заморожений",
+    "kcal": 57.0,
+    "protein": 3.6,
+    "fat": 0.4,
+    "carbs": 9.8,
+    "category": "Овочі",
+    "emoji": "🫛"
+  },
+  {
+    "name": "Броколі заморожена варена",
+    "kcal": 28.0,
+    "protein": 2.7,
+    "fat": 0.4,
+    "carbs": 4.5,
+    "category": "Овочі",
+    "emoji": "🥦"
+  },
+  {
+    "name": "Шпинат заморожений",
+    "kcal": 32.0,
+    "protein": 3.6,
+    "fat": 0.7,
+    "carbs": 2.2,
+    "category": "Овочі",
+    "emoji": "🥬"
+  },
+  {
+    "name": "Фруктова суміш заморожена",
+    "kcal": 48.0,
+    "protein": 0.8,
+    "fat": 0.2,
+    "carbs": 11.0,
+    "category": "Фрукти",
+    "emoji": "🫐"
+  },
+  {
+    "name": "Груша консервована",
+    "kcal": 65.0,
+    "protein": 0.3,
+    "fat": 0.1,
+    "carbs": 16.0,
+    "category": "Фрукти",
+    "emoji": "🍐"
+  },
+  {
+    "name": "Персики консервовані",
+    "kcal": 56.0,
+    "protein": 0.5,
+    "fat": 0.1,
+    "carbs": 14.0,
+    "category": "Фрукти",
+    "emoji": "🍑"
+  },
+  {
+    "name": "Вишня без кісточки заморожена",
+    "kcal": 52.0,
+    "protein": 1.1,
+    "fat": 0.4,
+    "carbs": 12.0,
+    "category": "Фрукти",
+    "emoji": "🍒"
+  },
+  {
+    "name": "Часниковий соус",
+    "kcal": 150.0,
+    "protein": 2.0,
+    "fat": 14.0,
+    "carbs": 4.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Тартар соус",
+    "kcal": 315.0,
+    "protein": 1.0,
+    "fat": 32.0,
+    "carbs": 3.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  },
+  {
+    "name": "Кисло-солодкий соус",
+    "kcal": 184.0,
+    "protein": 1.0,
+    "fat": 0.2,
+    "carbs": 45.0,
+    "category": "Олії",
+    "emoji": "🫙"
+  }
+]

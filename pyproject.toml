@@ -1,0 +1,26 @@
+[project]
+name = "ua-food-mcp"
+version = "0.1.0"
+description = "MCP server for a Ukrainian food & nutrition database: search 548 foods and count calories and macros from Claude"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+keywords = ["mcp", "model-context-protocol", "claude", "nutrition", "calories", "ukrainian"]
+dependencies = [
+    "mcp[cli]>=2.3.0",
+]
+
+[project.scripts]
+ua-food-mcp = "ua_food_mcp:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
