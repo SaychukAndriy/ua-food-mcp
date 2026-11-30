@@ -6,13 +6,11 @@ looks the foods up and does the math with real data instead of guessing.
 
 [Українська версія нижче ↓](#-українською)
 
-![tests](https://github.com/USERNAME/ua-food-mcp/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/SaychukAndriy/ua-food-mcp/actions/workflows/tests.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![MCP](https://img.shields.io/badge/MCP-server-8A2BE2)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
-<!-- Record a short screen capture of Claude Desktop using the server and save it as docs/demo.gif -->
-![demo](docs/demo.gif)
 
 ## Why
 
@@ -44,7 +42,7 @@ All tools are marked read-only (`readOnlyHint`), so clients know they never chan
 You need [uv](https://docs.astral.sh/uv/getting-started/installation/).
 
 ```bash
-git clone https://github.com/USERNAME/ua-food-mcp.git
+git clone https://github.com/SaychukAndriy/ua-food-mcp.git
 cd ua-food-mcp
 uv sync
 uv run pytest        # 20 tests
@@ -151,7 +149,7 @@ MIT
 ### Запуск
 
 ```bash
-git clone https://github.com/USERNAME/ua-food-mcp.git
+git clone https://github.com/SaychukAndriy/ua-food-mcp.git
 cd ua-food-mcp
 uv sync
 uv run pytest
